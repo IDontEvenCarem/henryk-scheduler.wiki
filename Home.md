@@ -5,7 +5,7 @@
  - **Henryk Scheduler** będzie oferować pełny zakres możliwości bez posiadania konta  
  - Przyjazny dla oka interfejs będzie mieć za zadanie stworzyć dobre środowisko dla nowych użytkowników  
  - Postęp użytkoniwka będzie zapisany na stronie, więc po zamknięciu przeglądarki i otwarci jej ponownie, wszystko będzie widoczne oraz gotowe do zmian  
- - Grafik będzie można pobrać w 2 formatach: **png** oraz **.hs** (format Henryk Schedulera)
+ - Grafik będzie można pobrać w 2 formatach: **.png** oraz **.hens** (format Henryk Schedulera)
 ## Tutorial... <== In progress ==>
 **>W trakcie konstrukcji<**
 
