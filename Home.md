@@ -1,5 +1,10 @@
 # Home Page
-**Henryk Scheduler** aplikacja webowa która zostanie stworzona głównie dla studentów. Aplikacja będzie mieć za zadanie ułatwienie zorganizowania grafiku z dodatkowymi elementami: notatki, wpisy do danego dnia oraz listę rzeczy do przygotowania na dany dzień/tydzień. 
+**Henryk Scheduler** aplikacja webowa która zostanie stworzona głównie dla studentów. Aplikacja będzie mieć za zadanie ułatwienie zorganizowania grafiku z dodatkowymi elementami: notatki, wpisy do danego dnia oraz listę rzeczy do przygotowania na dany dzień/tydzień.
+## Skład grupy
+ - Kajetan Owczarek
+ - Mateusz Pawlak
+ - Wojciech Łukowiak
+
 ## Główne cechy
  - Aplikacja po pełnym załadowaniu będzie działać pomimo braku internetu przez użytkownika dzięki **PWA (Progressive Web Application)**  
  - **Henryk Scheduler** będzie oferować pełny zakres możliwości bez posiadania konta  
