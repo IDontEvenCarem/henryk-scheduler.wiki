@@ -5,6 +5,20 @@
  - Mateusz Pawlak
  - Wojciech Łukowiak
 
+## Technologia użyta do aplikacji
+**Frontend:**
+* Vue
+* Vite
+* TS
+* CSS
+* Dexie  
+
+**Backend:**
+* JS
+* Express
+* JWT
+* Mongo
+
 ## Główne cechy
  - Aplikacja po pełnym załadowaniu będzie działać pomimo braku internetu przez użytkownika dzięki **PWA (Progressive Web Application)**  
  - **Henryk Scheduler** będzie oferować pełny zakres możliwości bez posiadania konta  
@@ -13,4 +27,4 @@
  - Grafik będzie można pobrać w 2 formatach: **.png** oraz **.hens** (format Henryk Schedulera)
 ## Tutorial... <== In progress ==>
 **>W trakcie konstrukcji<**
-
+Link do stronki <  > ?
