@@ -12,12 +12,12 @@
 * TS
 * CSS
 * Dexie  
+* Pinia
 
 **Backend:**
 * JS
 * Express
 * JWT
-* Mongo
 
 ## Główne cechy
  - Aplikacja po pełnym załadowaniu będzie działać pomimo braku internetu przez użytkownika dzięki **PWA (Progressive Web Application)**  
