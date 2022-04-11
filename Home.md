@@ -25,6 +25,10 @@
  - Przyjazny dla oka interfejs będzie mieć za zadanie stworzyć dobre środowisko dla nowych użytkowników  
  - Postęp użytkoniwka będzie zapisany na stronie, więc po zamknięciu przeglądarki i otwarci jej ponownie, wszystko będzie widoczne oraz gotowe do zmian  
  - Grafik będzie można pobrać w 2 formatach: **.png** oraz **.hens** (format Henryk Schedulera)
-## Tutorial... <== In progress ==>
-**>W trakcie konstrukcji<**
-Link do stronki <  > ?
+## Tutorial
+
+Link do stronki:  
+https://dev-henryk.idecm.win
+  
+**Zakładka todos:**  
+Tworzenie listy do zrobienia wraz z możliwością podłączenia notatek do danej rzeczy w liście
