@@ -18,6 +18,7 @@
 * JS
 * Express
 * JWT
+* Mongo DB
 
 ## Główne cechy
  - Aplikacja po pełnym załadowaniu będzie działać pomimo braku internetu przez użytkownika dzięki **PWA (Progressive Web Application)**  
@@ -31,4 +32,7 @@ Link do stronki:
 https://dev-henryk.idecm.win
   
 **Zakładka todos:**  
-Tworzenie listy do zrobienia wraz z możliwością podłączenia notatek do danej rzeczy w liście
+Tworzenie listy do zrobienia wraz z możliwością podłączenia notatek do danej rzeczy w liście  
+**Zakładka notes:**
+Tworzenie notatek przy pomocy podstawowego edytora tekstowego...  
+**In progress**
